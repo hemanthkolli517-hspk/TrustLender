@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.db
+.local_runtime_keys.json
+blockchain/cache/
+blockchain/artifacts/
+blockchain/.hh-cache/
+ipfs-service/ipfs-data/
+frontend/dist/
+shared/LoanTrustLedger.json

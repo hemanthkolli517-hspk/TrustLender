@@ -1,0 +1,19 @@
+{
+  "name": "finchain-forge-ipfs",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Local real IPFS node using Helia UnixFS + Blockstore with Kubo-compatible fallback",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "helia": "latest",
+    "@helia/unixfs": "latest",
+    "blockstore-fs": "latest",
+    "datastore-fs": "latest",
+    "multiformats": "latest",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5"
+  }
+}
